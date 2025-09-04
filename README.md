@@ -1,1 +1,1 @@
-# winshark
+Can you treat something with risk and excitement lightly, or not take your losses too seriously? Probably the problem with many new casino players is that they forget that losing isn’t just bad luck, it’s a normal part of the game. No matter how good the casino is. [Casino Winshark](https://winshark.com/) works great for me, and the conditions there are really fair and transparent, but that doesn’t cancel out the chance of losing, same as winning.
